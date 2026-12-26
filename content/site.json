@@ -91,26 +91,6 @@
       "url": "https://github.com/Areeba79/mantis-single-cell-spatial-ad"
     },
     {
-      "title": "ChEMBL EGFR Molecule Search",
-      "tags": [
-        "Python",
-        "ChEMBL",
-        "REST API"
-      ],
-      "text": "Extracts and cleans EGFR-targeting molecular bioactivity data using the ChEMBL REST API.",
-      "url": "https://github.com/Areeba79/chembl-egfr-molecule-search"
-    },
-    {
-      "title": "PubMed Article Extractor",
-      "tags": [
-        "Python",
-        "NCBI API",
-        "XML"
-      ],
-      "text": "Fetches and cleans PubMed oncology biomarker articles into structured JSON.",
-      "url": "https://github.com/Areeba79/pubmed-article-extractor"
-    },
-    {
       "title": "E. coli Whole-Genome Assembly",
       "tags": [
         "WGS",
