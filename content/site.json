@@ -306,11 +306,8 @@
     }
   ],
   "about": [
-    "I am an AI/ML researcher and computational biologist with an interdisciplinary background in artificial intelligence, bioinformatics and molecular sciences. I hold an M.Sc. in Computational and Integrative Sciences from Jawaharlal Nehru University (JNU) and a B.Sc. (Hons.) in Zoology from the University of Delhi.",
-    "My research focuses on developing intelligent, interpretable and scalable computational approaches to address complex scientific and biomedical challenges. My interests span deep learning, large language models, protein language models, multimodal learning, medical imaging, agentic AI, genomics and AI-driven scientific discovery.",
-    "Through my research engagements with the MIT Computational Biology Group, the Icahn School of Medicine at Mount Sinai and Jawaharlal Nehru University, I have contributed to computational research involving protein representation learning, genetic variant interpretation and biological data analysis.",
-    "Beyond academic research, I actively develop end-to-end AI/ML systems, open-source tools and research-oriented applications, integrating theoretical understanding with practical engineering.",
-    "My long-term vision is to contribute to the advancement of AI for Science by developing reliable, interpretable and generalisable intelligent systems that accelerate scientific discovery and address real-world challenges."
+    "I am an AI/ML researcher and computational biologist with an M.Sc. from Jawaharlal Nehru University and a B.Sc. (Hons.) from the University of Delhi.",
+    "My research spans deep learning, protein and large language models, genomics, medical imaging and agentic AI. Through research engagements with MIT, Mount Sinai and JNU, I aim to develop reliable, interpretable AI systems that accelerate scientific discovery."
   ],
   "gallery": [
     {
