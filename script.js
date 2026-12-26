@@ -9,7 +9,7 @@ const fmt = d => isNaN(new Date(d)) ? "" : new Date(d).toLocaleDateString("en-GB
 const li = a => `<ul>${(a || []).map(x => `<li>${esc(x.title)}${x.sub ? `<small>${esc(x.sub)}</small>` : ""}</li>`).join("")}</ul>`;
 const safeUrl = u => /^(https?:\/\/|\/|[\w.-]+\/|#)/i.test(u || "") ? u : "#";
 
-fetch("content/site.json").then(r => r.json()).then(init).catch(() => {
+fetch("content/site.json", { cache: "no-store" }).then(r => r.json()).then(init).catch(() => {
   document.body.insertAdjacentHTML("afterbegin", `<p style="padding:2rem">Content could not load. Open the site from its web address, not as a local file.</p>`);
 });
 
