@@ -62,6 +62,83 @@
       "text": "Built and deployed a liver segmentation research workstation using 637 CT/MRI slices from 10 CHAOS patients. Benchmarked three Mini U-Net models across six modality combinations, achieving Dice 0.878 on CT and 0.764 on MRI (one held-out patient each). Integrated intelligent slice ranking, predictive entropy and automated scan-derived biometry."
     },
     {
+      "title": "NEXUS-SLM — Agentic Commerce",
+      "tags": [
+        "SLM",
+        "Pydantic",
+        "AI Safety"
+      ],
+      "text": "Local small-language-model architecture for agentic commerce with structured intent parsing and deterministic transaction validation.",
+      "url": "https://github.com/Areeba79/NEXUS-SLM"
+    },
+    {
+      "title": "Multimodal Variant Mechanism Decomposition",
+      "tags": [
+        "MAVE",
+        "Variant effects",
+        "Uncertainty"
+      ],
+      "text": "Uncertainty-aware latent mechanism decomposition and cross-target rescueability validation for multiplexed variant-effect data.",
+      "url": "https://github.com/Areeba79/multimodal-variant-decomposition"
+    },
+    {
+      "title": "Single-cell and Spatial Transcriptomics",
+      "tags": [
+        "Single-cell",
+        "Spatial omics"
+      ],
+      "text": "Disease-informed gene discovery across cells, genes and pathways using single-cell and spatial transcriptomics.",
+      "url": "https://github.com/Areeba79/mantis-single-cell-spatial-ad"
+    },
+    {
+      "title": "ChEMBL EGFR Molecule Search",
+      "tags": [
+        "Python",
+        "ChEMBL",
+        "REST API"
+      ],
+      "text": "Extracts and cleans EGFR-targeting molecular bioactivity data using the ChEMBL REST API.",
+      "url": "https://github.com/Areeba79/chembl-egfr-molecule-search"
+    },
+    {
+      "title": "PubMed Article Extractor",
+      "tags": [
+        "Python",
+        "NCBI API",
+        "XML"
+      ],
+      "text": "Fetches and cleans PubMed oncology biomarker articles into structured JSON.",
+      "url": "https://github.com/Areeba79/pubmed-article-extractor"
+    },
+    {
+      "title": "E. coli Whole-Genome Assembly",
+      "tags": [
+        "WGS",
+        "Velvet",
+        "SOAPdenovo"
+      ],
+      "text": "Automated quality control, trimming and de novo genome assembly pipeline.",
+      "url": "https://github.com/Areeba79/E.-coli-WGS-Assembly-Pipeline"
+    },
+    {
+      "title": "Yeast Genome Assembly — PacBio",
+      "tags": [
+        "PacBio",
+        "Genome assembly"
+      ],
+      "text": "Repository for a PacBio yeast genome assembly project.",
+      "url": "https://github.com/Areeba79/yeast-genome-assembly-pacbio"
+    },
+    {
+      "title": "Variant Classification Dataset",
+      "tags": [
+        "Variant classification",
+        "Dataset"
+      ],
+      "text": "Repository for variant classification dataset development.",
+      "url": "https://github.com/Areeba79/variant_dataset"
+    },
+    {
       "title": "Thermostable IsPETase variants",
       "tags": [
         "ESM-2",
