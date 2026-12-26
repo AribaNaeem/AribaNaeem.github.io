@@ -40,6 +40,7 @@ function init(C) {
     <article class="tl"><time>${esc(r.when)}</time><div><h3>${esc(r.role)}</h3><p class="org">${esc(r.org)}</p><p>${esc(r.text)}</p></div></article>`).join("");
   $("#projects").innerHTML = (C.projects || []).map(p => {
     const body = `<div><h3>${esc(p.title)}</h3><p>${esc(p.text)}</p><div class="tags">${(p.tags || []).map(t => `<span>${esc(t)}</span>`).join("")}</div>${p.url ? `<span class="go">View on GitHub</span>` : ""}</div>`;
+    if (p.demo) return `<article class="card">${body.replace(`<span class="go">View on GitHub</span>`, "")}<div><a class="go" href="${esc(safeUrl(p.url))}" target="_blank" rel="noopener">View on GitHub</a> · <a class="go" href="${esc(safeUrl(p.demo))}" target="_blank" rel="noopener">Live dashboard</a></div></article>`;
     return p.url ? `<a class="card" href="${esc(safeUrl(p.url))}" target="_blank" rel="noopener">${body}</a>` : `<article class="card">${body}</article>`;
   }).join("");
   $("#skillGrid").innerHTML = (C.skills || []).map(s => `<div class="skill"><h3>${esc(s.group)}</h3><div class="chips">${(s.items || []).map(i => `<span>${esc(i)}</span>`).join("")}</div></div>`).join("");
