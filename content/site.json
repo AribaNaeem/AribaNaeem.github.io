@@ -279,35 +279,38 @@
   ],
   "education": [
     {
-      "title": "M.Sc., Computational and Integrative Sciences (Bioinformatics)",
-      "sub": "Jawaharlal Nehru University, New Delhi · 2024–2026 · CGPA 7.12 / 9.0"
+      "title": "Master of Science (M.Sc.) — Computational and Integrative Sciences (Bioinformatics)",
+      "sub": "Jawaharlal Nehru University, New Delhi, India · 2024–2026 | CGPA: 7.12/9.0"
     },
     {
-      "title": "B.Sc. (Hons.), Zoology",
-      "sub": "Deshbandhu College, University of Delhi · 2021–2024 · CGPA 7.58 / 10"
+      "title": "Bachelor of Science (B.Sc. Hons.) — Zoology",
+      "sub": "Deshbandhu College, University of Delhi, India · 2021–2024 | CGPA: 7.58/10.0"
     }
   ],
   "honors": [
     {
-      "title": "All India Rank 1, CUET-PG 2024 (Nanosciences)",
-      "sub": ""
+      "title": "All India Rank 1 — CUET-PG 2024, Nanosciences",
+      "sub": "Secured the highest national rank in the Common University Entrance Test for postgraduate studies in Nanosciences."
     },
     {
-      "title": "Organiser, National Symposium on Start-ups in Biological Sciences",
-      "sub": "2024"
+      "title": "Organiser — National Symposium on Start-ups in Biological Sciences | 2024",
+      "sub": "Contributed to the organisation of an academic symposium focused on entrepreneurship and innovation in biological sciences."
     },
     {
-      "title": "Organiser and workshop lead, GEE-Quiz and Google Earth Engine Workshop",
-      "sub": "2022"
+      "title": "Organiser & Workshop Lead — GEE-Quiz and Google Earth Engine Workshop | 2022",
+      "sub": "Contributed to the organisation and delivery of a technical workshop focused on Google Earth Engine."
     },
     {
-      "title": "Student coordinator, International Conference on Natural Products and Human Health",
-      "sub": "2022"
+      "title": "Student Coordinator — International Conference on Natural Products and Human Health | 2022",
+      "sub": "Contributed to academic event coordination and conference organisation."
     }
   ],
   "about": [
-    "I’m a computational biologist with an M.Sc. in Computational and Integrative Sciences from Jawaharlal Nehru University and a B.Sc. (Hons.) in Zoology from the University of Delhi.",
-    "My work sits between machine learning and molecular biology: understanding what protein language models actually learn, and using them to engineer proteins and interpret genetic variants. I speak English, Hindi and Urdu."
+    "I am an AI/ML researcher and computational biologist with an interdisciplinary background in artificial intelligence, bioinformatics and molecular sciences. I hold an M.Sc. in Computational and Integrative Sciences from Jawaharlal Nehru University (JNU) and a B.Sc. (Hons.) in Zoology from the University of Delhi.",
+    "My research focuses on developing intelligent, interpretable and scalable computational approaches to address complex scientific and biomedical challenges. My interests span deep learning, large language models, protein language models, multimodal learning, medical imaging, agentic AI, genomics and AI-driven scientific discovery.",
+    "Through my research engagements with the MIT Computational Biology Group, the Icahn School of Medicine at Mount Sinai and Jawaharlal Nehru University, I have contributed to computational research involving protein representation learning, genetic variant interpretation and biological data analysis.",
+    "Beyond academic research, I actively develop end-to-end AI/ML systems, open-source tools and research-oriented applications, integrating theoretical understanding with practical engineering.",
+    "My long-term vision is to contribute to the advancement of AI for Science by developing reliable, interpretable and generalisable intelligent systems that accelerate scientific discovery and address real-world challenges."
   ],
   "gallery": [
     {
@@ -356,5 +359,6 @@
       "text": "Evaluates whether protein language models (ProtBERT, ESM-2 and ProtT5) capture biologically meaningful information in their representations, using computational and deep-learning analyses.",
       "link": ""
     }
-  ]
+  ],
+  "languages": "English · Hindi · Urdu"
 }
