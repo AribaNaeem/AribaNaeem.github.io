@@ -4,7 +4,7 @@
   "tagline": "Building Intelligent and Interpretable AI for Biology",
   "intro": "I build AI and machine-learning workflows for protein, DNA and variant analysis, aiming for models that are reliable and interpretable enough to guide real biological discovery.",
   "now": "Now: research intern at the Itan Lab, Icahn School of Medicine at Mount Sinai, and at SciWhyLab, Jawaharlal Nehru University.",
-  "photo": "images/photo26.png",
+  "photo": "images/WhatsApp Image 2026-12-26 at 5.41.06 AM.jpeg",
   "cv": "Ariba_CV_2026.pdf",
   "email": "areebasaifi6844@gmail.com",
   "socials": [
@@ -304,6 +304,34 @@
     "My work sits between machine learning and molecular biology: understanding what protein language models actually learn, and using them to engineer proteins and interpret genetic variants. I speak English, Hindi and Urdu."
   ],
   "gallery": [
+    {
+      "src": "images/WhatsApp Image 2026-12-26 at 5.41.07 AM.jpeg",
+      "title": "Agentic AI Workshop 2026 | IIT Delhi",
+      "cat": "Events",
+      "text": "Attended a two-day Agentic AI Workshop at IIT Delhi, exploring efficient, focused and safe agentic AI systems. | 14–15 December 2026",
+      "date": "2026-12-15"
+    },
+    {
+      "src": "images/WhatsApp Image 2026-12-26 at 5.41.07 AM (1).jpeg",
+      "title": "At IIT Delhi",
+      "cat": "Events",
+      "text": "Attended a two-day Agentic AI Workshop at IIT Delhi, exploring efficient, focused and safe agentic AI systems. | 14–15 December 2026",
+      "date": "2026-12-15"
+    },
+    {
+      "src": "images/WhatsApp Image 2026-12-26 at 5.41.08 AM.jpeg",
+      "title": "Agentic AI Workshop — Event Venue",
+      "cat": "Events",
+      "text": "Attended a two-day Agentic AI Workshop at IIT Delhi, exploring efficient, focused and safe agentic AI systems. | 14–15 December 2026",
+      "date": "2026-12-15"
+    },
+    {
+      "src": "images/WhatsApp Image 2026-12-26 at 5.41.08 AM (1).jpeg",
+      "title": "Agentic AI Workshop — Research Sessions",
+      "cat": "Events",
+      "text": "Attended a two-day Agentic AI Workshop at IIT Delhi, exploring efficient, focused and safe agentic AI systems. | 14–15 December 2026",
+      "date": "2026-12-15"
+    },
     {
       "src": "images/66542.png",
       "title": "Quantifying EvolutionaryInformation captured in Protein Langugae Models (PLMs)",
