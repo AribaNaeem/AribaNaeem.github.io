@@ -30,7 +30,7 @@ function init(C) {
   $("#cv").href = C.cv || "#";
   portrait($("#heroPhoto"), C);
   portrait($("#photo"), C);
-  $("#aboutText").innerHTML = `<h2>About me</h2>${(C.about || []).map(p => `<p>${esc(p)}</p>`).join("")}<h3>Education</h3>${li(C.education)}<h3>Honours and service</h3>${li(C.honors)}`;
+  $("#aboutText").innerHTML = `<h2>About me</h2>${(C.about || []).map(p => `<p>${esc(p)}</p>`).join("")}<h3>Education</h3>${li(C.education)}<h3>Honours &amp; Achievements</h3>${li((C.honors || []).slice(0,1))}<h3>Academic Leadership &amp; Service</h3>${li((C.honors || []).slice(1))}<h3>Languages</h3><p>${esc(C.languages || "")}</p>`;
   $("#mail").textContent = C.email;
   $("#mail").href = `mailto:${C.email}`;
   $("#socials").innerHTML = (C.socials || []).map(s => `<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.label)}</a>`).join("");
